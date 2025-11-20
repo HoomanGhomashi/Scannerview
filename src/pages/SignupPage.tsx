@@ -6,8 +6,8 @@ export function SignupPage() {
     const { register, handleSubmit, formState: { errors } } = useForm<FormSignup>();
     const navigate = useNavigate();
     const onSubmit = (data: FormSignup) => {
-        localStorage.setItem("user", JSON.stringify(data.username));
-        console.log(data);
+        localStorage.setItem("user", JSON.stringify(data));
+        // console.log(data);
         navigate("/");   // هر صفحه‌ای که خواستی
 
     }

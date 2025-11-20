@@ -11,13 +11,17 @@ export const Header = () => {
     };
     return (
         <header className="header">
-            <h2>{user ? `Welcome ${user}` : " Welcome Guest"}</h2>
-
+            <h2>{user ? `Welcome ${user.username}` : " Welcome Guest"}</h2>
+            <hr />
             <nav>
                 <Link to="/">Home</Link> |{" "}
+                <Link to="/dashboard">Dashboard</Link> |{" "}
+                <Link to="/userinfo">UserInformation</Link> |{" "}
                 <button onClick={user ? handleLogout : () => navigate("/signup")}>
                     {user ? "Logout" : "Signup / Login"}
                 </button>
+                <hr />
+
             </nav>
         </header>
     );
