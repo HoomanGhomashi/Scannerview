@@ -1,0 +1,83 @@
+.user-info-page {
+  padding: 30px;
+  background: #0f172a;
+  min-height: 100vh;
+  color: #f1f5f9;
+  justify-content: center;
+  /* وسط افقی */
+  align-items: center;
+}
+
+/* کارت اطلاعات کاربر */
+.user-card {
+  background: linear-gradient(135deg, #1e293b, #020617);
+  padding: 25px;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+}
+
+.user-card h1 {
+  margin-bottom: 15px;
+  font-size: 24px;
+}
+
+/* نمایش یوزر */
+.user-details p {
+  font-size: 15px;
+  margin: 6px 0;
+  color: #cbd5f5;
+}
+
+.info-form-card {
+  width: 50%;
+  background: #1e293b;
+  padding: 25px;
+  border-radius: 16px;
+  margin-top: 20px;
+}
+
+
+/* فرم */
+.info-form {
+  display: grid;
+  gap: 15px;
+}
+
+/* کنترل های ورودی */
+.form-group label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: 600;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 10px;
+  border-radius: 10px;
+  border: 1px solid #334155;
+  background: #020617;
+  color: white;
+}
+
+/* دکمه */
+.info-btn {
+  background: linear-gradient(to right, #2563eb, #38bdf8);
+  border: none;
+  padding: 12px;
+  border-radius: 12px;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.info-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(56, 189, 248, 0.5);
+}
+
+.info-form-card-container {
+  display: flex;
+  justify-content: center;
+  /* وسط افقی */
+}

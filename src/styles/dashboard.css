@@ -1,0 +1,35 @@
+.dashboard {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 20px;
+    background-color: #111827;
+    min-height: 100vh;
+}
+
+.card {
+    background-color: #374151;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.card h3 ,p{
+    margin-top: 0;
+    color: #f9f9f9;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 10px;
+    margin-bottom: 15px;
+}
+
+.user-card,
+.scan-info {
+    flex: 1 1 300px;
+    /* Permet aux cartes de s'adapter à la taille de l'écran */
+}
+
+.chart-card {
+    flex: 1 1 100%;
+    /* La carte du graphique prend toute la largeur */
+}

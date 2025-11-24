@@ -1,0 +1,82 @@
+.scan-details {
+  padding: 20px;
+  color: white;
+}
+
+/* مدل فیک سه بعدی */
+.model-preview {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.model-image {
+  width: 300px;
+  height: 300px;
+  padding: 2px;
+  margin-bottom: 25px;
+  background: radial-gradient(circle, #1e293b, #020617);
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  letter-spacing: 2px;
+  color: #38bdf8;
+  box-shadow: 0 0 30px rgba(56,189,248,0.4);
+}
+
+/* تب ها */
+.tabs {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.tabs button {
+  padding: 10px 20px;
+  border: none;
+  background: #1f2937;
+  color: white;
+  cursor: pointer;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+.tabs button.active {
+  background: #2563eb;
+}
+
+/* اندازه ها */
+.measurements {
+  width: 80% ;
+  background: #020617;
+  padding: 55px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+}
+
+.measurements ul {
+  list-style: none;
+  padding: 0;
+}
+
+.measurements li {
+  padding: 6px 0;
+  font-size: 15px;
+}
+
+/* دکمه خروجی */
+.export-btn {
+  background: #16a34a;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 10px;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.export-btn:hover {
+  background: #15803d;
+}

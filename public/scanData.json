@@ -1,0 +1,15 @@
+{
+  "raw": {
+    "wrist": 18,
+    "forearm": 30,
+    "bicep": 38,
+    "length": 175
+  },
+  "processed": {
+    "wrist": 17.5,
+    "forearm": 29,
+    "bicep": 36.5,
+    "length": 174
+  }
+}
+ 

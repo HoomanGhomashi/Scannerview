@@ -1,28 +1,50 @@
 import { Link, useNavigate } from "react-router-dom";
-import React from "react";
+import "../styles/Header.css";
 
 export const Header = () => {
     const navigate = useNavigate();
     const user = JSON.parse(localStorage.getItem("user") || "null");
-    const handleLogout = () => {
-        // localStorage.removeItem("user");
-        navigate("/signup");
 
+    const handleLogout = () => {
+        localStorage.removeItem("user");
+        navigate("/signup");
     };
+
     return (
-        <header className="header">
-            <h2>{user ? `Welcome ${user.username}` : " Welcome Guest"}</h2>
-            <hr />
-            <nav>
-                <Link to="/">Home</Link> |{" "}
-                <Link to="/dashboard">Dashboard</Link> |{" "}
-                <Link to="/userinfo">UserInformation</Link> |{" "}
-                <button onClick={user ? handleLogout : () => navigate("/signup")}>
+        <div className="layout">
+
+            {/* Top Bar */}
+            <header className="topbar">
+                <h2>
+                    {user?.username ? `Welcome ${user.username}` : "Welcome Guest"}
+                </h2>
+
+                <button
+                    className="auth-btn"
+                    onClick={user ? handleLogout : () => navigate("/signup")}
+                >
                     {user ? "Logout" : "Signup / Login"}
                 </button>
-                <hr />
+            </header>
 
-            </nav>
-        </header>
+            {/* Sidebar */}
+            <aside className="sidebar">
+                <Link to="/" className="nav-item">
+                    🏠 <span>Home</span>
+                </Link>
+
+                <Link to="/dashboard" className="nav-item">
+                    📊 <span>Dashboard</span>
+                </Link>
+
+                <Link to="/userinfo" className="nav-item">
+                    👤 <span>User Info</span>
+                </Link>
+                <Link to="/scan" className="nav-item">
+                    3D📷 <span>Scan</span>
+                </Link>
+            </aside>
+
+        </div>
     );
-}
+};

@@ -8,6 +8,8 @@ import {
   ResponsiveContainer
 } from "recharts";
 
+import '../styles/dashboard.css';
+
 const scanData = [
   { name: "Scan 1", height: 175, volume: 65, width: 40 },
   { name: "Scan 2", height: 176, volume: 66, width: 41 },
@@ -21,14 +23,13 @@ export function Dashboard() {
     <div className="dashboard">
 
       {/* User Info Card */}
-      <div className="card user-card">
-        <h3>User Information</h3>
-        <p><strong>Username:</strong> {user?.username}</p>
-        <p><strong>Email:</strong> {user?.email}</p>
-      </div>
 
       {/* Scan Info */}
       <div className="card scan-info">
+        <h3>User Information</h3>
+        <p><strong>Username:</strong> {user?.username}</p>
+        <p><strong>Email:</strong> {user?.email}</p>
+        <hr />
         <h3>Last Scan</h3>
         <p><strong>Date:</strong> 2025-07-15</p>
         <p><strong>Type:</strong> Full Body Scan</p>

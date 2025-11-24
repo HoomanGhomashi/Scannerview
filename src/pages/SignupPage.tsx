@@ -2,6 +2,9 @@ import React, { use } from 'react'
 import { useForm } from 'react-hook-form'
 import { useNavigate } from "react-router-dom";
 import type { FormSignup } from "../types/SignupPageTypes";
+import "../styles/SignupPage.css";
+import { Button } from "../components/ui/Button";
+
 export function SignupPage() {
     const { register, handleSubmit, formState: { errors } } = useForm<FormSignup>();
     const navigate = useNavigate();
